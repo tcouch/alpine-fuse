@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alpine.js + Fuse.js Search Demo</title>
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Alpine.js from CDN -->
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    
+    <!-- Fuse.js from CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js"></script>
+</head>
+<body>
+    <div class="container" x-data="searchApp()">
+        <div class="header">
+            <h1>People Search</h1>
+            <p>Search through our team members using Alpine.js and Fuse.js</p>
+        </div>
+        
+        <div class="search-container">
+            <input 
+                type="text" 
+                class="search-input" 
+                placeholder="Search by name, role, or motto..."
+                x-model="searchTerm"
+                @input="performSearch()"
+            >
+            <div x-show="searchTerm && filteredResults.length > 0" class="results-count" x-text="`${filteredResults.length} result${filteredResults.length !== 1 ? 's' : ''} found`"></div>
+        </div>
+        
+        <div x-show="loading" class="loading">
+            Loading people data...
+        </div>
+        
+        <div x-show="!loading && searchTerm && filteredResults.length === 0" class="no-results">
+            No results found for "<span x-text="searchTerm"></span>"
+        </div>
+        
+        <div x-show="!loading && (!searchTerm || filteredResults.length > 0)" class="results-container">
+            <template x-for="person in (searchTerm ? filteredResults : people)" :key="person.id">
+                <div class="person-card">
+                    <div class="person-name" x-text="person.name"></div>
+                    <div class="person-role" x-text="person.role"></div>
+                    <div class="person-motto" x-text="person.motto"></div>
+                </div>
+            </template>
+        </div>
+    </div>
+
+    <script>
+        function searchApp() {
+            return {
+                people: [],
+                filteredResults: [],
+                searchTerm: '',
+                loading: true,
+                fuse: null,
+                
+                async init() {
+                    try {
+                        const response = await fetch('./people.json');
+                        this.people = await response.json();
+                        
+                        // Initialize Fuse.js with search configuration
+                        this.fuse = new Fuse(this.people, {
+                            keys: ['name', 'role', 'motto'],
+                            threshold: 0.3, // Lower threshold means more strict matching
+                            includeScore: true,
+                            includeMatches: true
+                        });
+                        
+                        this.loading = false;
+                    } catch (error) {
+                        console.error('Error loading data:', error);
+                        this.loading = false;
+                    }
+                },
+                
+                performSearch() {
+                    if (!this.searchTerm.trim()) {
+                        this.filteredResults = [];
+                        return;
+                    }
+                    
+                    if (this.fuse) {
+                        const results = this.fuse.search(this.searchTerm);
+                        this.filteredResults = results.map(result => result.item);
+                    }
+                }
+            }
+        }
+    </script>
+</body>
+</html>

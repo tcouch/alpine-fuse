@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "name": "Hannah Nguyen",
+    "role": "HR",
+    "motto": "The only person you are destined to become is the person you decide to be"
+  },
+  {
+    "id": 2,
+    "name": "Tara Hill",
+    "role": "finance",
+    "motto": "You've figured things out before"
+  },
+  {
+    "id": 3,
+    "name": "Dean Kelly",
+    "role": "developer",
+    "motto": "The only place where success comes before work is in the dictionary"
+  },
+  {
+    "id": 4,
+    "name": "Maya Lewis",
+    "role": "HR",
+    "motto": "Don't let yesterday take up too much of today"
+  },
+  {
+    "id": 5,
+    "name": "Felix Scott",
+    "role": "developer",
+    "motto": "Micro moves lead to momentum"
+  },
+  {
+    "id": 6,
+    "name": "Xara Chavez",
+    "role": "developer",
+    "motto": "Nothing is impossible, the word itself says I'm possible"
+  },
+  {
+    "id": 7,
+    "name": "Frank Baker",
+    "role": "finance",
+    "motto": "I can pause without guilt"
+  },
+  {
+    "id": 8,
+    "name": "Gwen Walker",
+    "role": "developer",
+    "motto": "Stay rooted, not rigid"
+  },
+  {
+    "id": 9,
+    "name": "Xara Reed",
+    "role": "sales",
+    "motto": "I don't have to do it all today"
+  },
+  {
+    "id": 10,
+    "name": "Hannah Foster",
+    "role": "finance",
+    "motto": "I'm allowed to pause"
+  },
+  {
+    "id": 11,
+    "name": "Eve Phillips",
+    "role": "HR",
+    "motto": "If you are working on something that you really care about, you don't have to be pushed"
+  },
+  {
+    "id": 12,
+    "name": "Cara Baker",
+    "role": "HR",
+    "motto": "It's okay if all I did today was exist"
+  },
+  {
+    "id": 13,
+    "name": "Henry Adams",
+    "role": "developer",
+    "motto": "Mood is not momentum"
+  },
+  {
+    "id": 14,
+    "name": "Jake Patel",
+    "role": "sales",
+    "motto": "Right now, I'm safe"
+  },
+  {
+    "id": 15,
+    "name": "Yara Murphy",
+    "role": "HR",
+    "motto": "Don't let yesterday take up too much of today"
+  },
+  {
+    "id": 16,
+    "name": "Uma Moore",
+    "role": "sales",
+    "motto": "Intention over impulse"
+  },
+  {
+    "id": 17,
+    "name": "Jace Johnson",
+    "role": "finance",
+    "motto": "Life has got all those twists and turns"
+  },
+  {
+    "id": 18,
+    "name": "Victor Patel",
+    "role": "finance",
+    "motto": "It's okay if all I did today was exist"
+  },
+  {
+    "id": 19,
+    "name": "Gina Foster",
+    "role": "finance",
+    "motto": "Who do I want to be in this moment?"
+  },
+  {
+    "id": 20,
+    "name": "Quinn Jones",
+    "role": "sales",
+    "motto": "I'm allowed to pause"
+  },
+  {
+    "id": 21,
+    "name": "Tina Williams",
+    "role": "developer",
+    "motto": "The only way to do great work is to love what you do"
+  },
+  {
+    "id": 22,
+    "name": "Opal Ramirez",
+    "role": "finance",
+    "motto": "Even small steps count"
+  },
+  {
+    "id": 23,
+    "name": "Kevin Lopez",
+    "role": "finance",
+    "motto": "You don't have to feel ready to begin"
+  },
+  {
+    "id": 24,
+    "name": "Steve Wood",
+    "role": "developer",
+    "motto": "All our dreams can come true if we have the courage to pursue them"
+  },
+  {
+    "id": 25,
+    "name": "Sean Wood",
+    "role": "developer",
+    "motto": "Success is not final, failure is not fatal"
+  },
+  {
+    "id": 26,
+    "name": "Zoe Thomas",
+    "role": "developer",
+    "motto": "I don't have to like this to survive it"
+  },
+  {
+    "id": 27,
+    "name": "Amy Thomas",
+    "role": "finance",
+    "motto": "It's okay if all I did today was exist"
+  },
+  {
+    "id": 28,
+    "name": "Charlie Patel",
+    "role": "sales",
+    "motto": "Nothing is impossible, the word itself says I'm possible"
+  },
+  {
+    "id": 29,
+    "name": "Gina Turner",
+    "role": "finance",
+    "motto": "I don't have to like this to survive it"
+  },
+  {
+    "id": 30,
+    "name": "Quinn Patel",
+    "role": "finance",
+    "motto": "Intention over impulse"
+  },
+  {
+    "id": 31,
+    "name": "Julia Rogers",
+    "role": "HR",
+    "motto": "Keep what matters. Let the rest go"
+  },
+  {
+    "id": 32,
+    "name": "Noah Sanchez",
+    "role": "sales",
+    "motto": "Stay rooted, not rigid"
+  },
+  {
+    "id": 33,
+    "name": "Quincy Rivera",
+    "role": "sales",
+    "motto": "Better is better"
+  },
+  {
+    "id": 34,
+    "name": "Sage Jackson",
+    "role": "finance",
+    "motto": "My worst moments don't define me"
+  },
+  {
+    "id": 35,
+    "name": "Ian Brooks",
+    "role": "HR",
+    "motto": "If you are working on something that you really care about, you don't have to be pushed"
+  },
+  {
+    "id": 36,
+    "name": "Cora Baker",
+    "role": "developer",
+    "motto": "Life is what happens to you while you are busy making other plans"
+  },
+  {
+    "id": 37,
+    "name": "Ruby Young",
+    "role": "developer",
+    "motto": "Soft is strong"
+  },
+  {
+    "id": 38,
+    "name": "Eve Bennett",
+    "role": "sales",
+    "motto": "If you are working on something that you really care about, you don't have to be pushed"
+  },
+  {
+    "id": 39,
+    "name": "Charlie Wright",
+    "role": "sales",
+    "motto": "The only impossible journey is the one you never begin"
+  },
+  {
+    "id": 40,
+    "name": "Uma Richardson",
+    "role": "HR",
+    "motto": "Mood is not momentum"
+  },
+  {
+    "id": 41,
+    "name": "Sage Nguyen",
+    "role": "finance",
+    "motto": "Don't hustle for your worth"
+  },
+  {
+    "id": 42,
+    "name": "Tara Smith",
+    "role": "developer",
+    "motto": "You learn more from failure than from success"
+  },
+  {
+    "id": 43,
+    "name": "Nina Richardson",
+    "role": "HR",
+    "motto": "I'm allowed to pause"
+  },
+  {
+    "id": 44,
+    "name": "Xara Stewart",
+    "role": "developer",
+    "motto": "I can be struggling and still be worthy of care"
+  },
+  {
+    "id": 45,
+    "name": "Julia Cruz",
+    "role": "sales",
+    "motto": "Focus on the next right step"
+  },
+  {
+    "id": 46,
+    "name": "Gina Cook",
+    "role": "HR",
+    "motto": "Right now, I'm safe"
+  },
+  {
+    "id": 47,
+    "name": "Mike Brooks",
+    "role": "finance",
+    "motto": "You can restart at any moment"
+  },
+  {
+    "id": 48,
+    "name": "Ulysses Hill",
+    "role": "HR",
+    "motto": "Breathe first"
+  },
+  {
+    "id": 49,
+    "name": "Yara Murphy",
+    "role": "finance",
+    "motto": "You learn more from failure than from success"
+  },
+  {
+    "id": 50,
+    "name": "Tara Hall",
+    "role": "developer",
+    "motto": "Mood is not momentum"
+  },
+  {
+    "id": 51,
+    "name": "Felix Scott",
+    "role": "sales",
+    "motto": "Your worth is not your output"
+  },
+  {
+    "id": 52,
+    "name": "Uma Smith",
+    "role": "sales",
+    "motto": "What matters most right now?"
+  },
+  {
+    "id": 53,
+    "name": "Cora Cooper",
+    "role": "HR",
+    "motto": "Respond, don't react"
+  },
+  {
+    "id": 54,
+    "name": "Steve Flores",
+    "role": "HR",
+    "motto": "There is nothing impossible to they who will try"
+  },
+  {
+    "id": 55,
+    "name": "Gina Brown",
+    "role": "developer",
+    "motto": "Don't be pushed around by the fears in your mind"
+  },
+  {
+    "id": 56,
+    "name": "Xara Patel",
+    "role": "HR",
+    "motto": "Start with stillness"
+  },
+  {
+    "id": 57,
+    "name": "Alice Anderson",
+    "role": "finance",
+    "motto": "Not every thought is worth my energy"
+  },
+  {
+    "id": 58,
+    "name": "Ruby Phillips",
+    "role": "finance",
+    "motto": "If you are not willing to risk the usual, you will have to settle for the ordinary"
+  },
+  {
+    "id": 59,
+    "name": "Gwen Price",
+    "role": "finance",
+    "motto": "When you have a dream, you've got to grab it and never let go"
+  },
+  {
+    "id": 60,
+    "name": "Lisa Lee",
+    "role": "developer",
+    "motto": "Breathe first"
+  },
+  {
+    "id": 61,
+    "name": "Tyler Thompson",
+    "role": "developer",
+    "motto": "Integrity over image"
+  },
+  {
+    "id": 62,
+    "name": "Hannah King",
+    "role": "HR",
+    "motto": "One thing at a time"
+  },
+  {
+    "id": 63,
+    "name": "Leo Nelson",
+    "role": "finance",
+    "motto": "Lead with staying present"
+  },
+  {
+    "id": 64,
+    "name": "Jace Phillips",
+    "role": "developer",
+    "motto": "Action first, motivation second"
+  },
+  {
+    "id": 65,
+    "name": "Quinn Phillips",
+    "role": "sales",
+    "motto": "Stop chasing the money and start chasing the passion"
+  },
+  {
+    "id": 66,
+    "name": "Owen Evans",
+    "role": "sales",
+    "motto": "You don't have to feel ready to begin"
+  },
+  {
+    "id": 67,
+    "name": "Paul Miller",
+    "role": "developer",
+    "motto": "Respond, don't react"
+  },
+  {
+    "id": 68,
+    "name": "Lisa Thomas",
+    "role": "HR",
+    "motto": "Less proving. More being"
+  },
+  {
+    "id": 69,
+    "name": "Olivia White",
+    "role": "HR",
+    "motto": "You learn more from failure than from success"
+  },
+  {
+    "id": 70,
+    "name": "Bob Jones",
+    "role": "HR",
+    "motto": "You learn more from failure than from success"
+  },
+  {
+    "id": 71,
+    "name": "Owen Diaz",
+    "role": "finance",
+    "motto": "The only person you are destined to become is the person you decide to be"
+  },
+  {
+    "id": 72,
+    "name": "Paul Hill",
+    "role": "finance",
+    "motto": "Go confidently in the direction of your dreams"
+  },
+  {
+    "id": 73,
+    "name": "Rachel Moore",
+    "role": "sales",
+    "motto": "I've done tough things before"
+  },
+  {
+    "id": 74,
+    "name": "Tyler Clark",
+    "role": "finance",
+    "motto": "Better is better"
+  },
+  {
+    "id": 75,
+    "name": "Kate Scott",
+    "role": "HR",
+    "motto": "Success is not final, failure is not fatal"
+  },
+  {
+    "id": 76,
+    "name": "Kelly Morris",
+    "role": "sales",
+    "motto": "This, too, is part of it"
+  },
+  {
+    "id": 77,
+    "name": "Liam Gutierrez",
+    "role": "HR",
+    "motto": "My pace is valid"
+  },
+  {
+    "id": 78,
+    "name": "Kate Thompson",
+    "role": "developer",
+    "motto": "If you are working on something that you really care about, you don't have to be pushed"
+  },
+  {
+    "id": 79,
+    "name": "Diana Kim",
+    "role": "finance",
+    "motto": "I'm allowed to be a work in progress"
+  },
+  {
+    "id": 80,
+    "name": "Cora Nguyen",
+    "role": "developer",
+    "motto": "Keep effing going"
+  },
+  {
+    "id": 81,
+    "name": "Hugo Miller",
+    "role": "HR",
+    "motto": "Respond, don't react"
+  },
+  {
+    "id": 82,
+    "name": "Charlie Richardson",
+    "role": "HR",
+    "motto": "I've done tough things before"
+  },
+  {
+    "id": 83,
+    "name": "Noah Ruiz",
+    "role": "HR",
+    "motto": "Choose what you carry"
+  },
+  {
+    "id": 84,
+    "name": "Kelly Peterson",
+    "role": "finance",
+    "motto": "Even small steps count"
+  },
+  {
+    "id": 85,
+    "name": "Bob Reyes",
+    "role": "developer",
+    "motto": "Integrity over image"
+  },
+  {
+    "id": 86,
+    "name": "Noah Torres",
+    "role": "sales",
+    "motto": "One meltdown at a time"
+  },
+  {
+    "id": 87,
+    "name": "Nick Smith",
+    "role": "developer",
+    "motto": "No feeling is final"
+  },
+  {
+    "id": 88,
+    "name": "Felix Wilson",
+    "role": "HR",
+    "motto": "Success is walking from failure to failure with no loss of enthusiasm"
+  },
+  {
+    "id": 89,
+    "name": "Ugo Garcia",
+    "role": "sales",
+    "motto": "The only person you are destined to become is the person you decide to be"
+  },
+  {
+    "id": 90,
+    "name": "Jace Sanders",
+    "role": "developer",
+    "motto": "Soft is strong"
+  },
+  {
+    "id": 91,
+    "name": "Quincy Hill",
+    "role": "developer",
+    "motto": "Soft is strong"
+  },
+  {
+    "id": 92,
+    "name": "Blake Parker",
+    "role": "sales",
+    "motto": "I'm allowed to be a work in progress"
+  },
+  {
+    "id": 93,
+    "name": "Steve Sanders",
+    "role": "finance",
+    "motto": "Not every thought is worth my energy"
+  },
+  {
+    "id": 94,
+    "name": "Riley Cox",
+    "role": "HR",
+    "motto": "The way to get started is to quit talking and begin doing"
+  },
+  {
+    "id": 95,
+    "name": "Ruby Parker",
+    "role": "finance",
+    "motto": "In the middle of difficulty lies opportunity"
+  },
+  {
+    "id": 96,
+    "name": "Tina Clark",
+    "role": "developer",
+    "motto": "Breathe first"
+  },
+  {
+    "id": 97,
+    "name": "Wendy Reyes",
+    "role": "HR",
+    "motto": "I'm allowed to rest"
+  },
+  {
+    "id": 98,
+    "name": "Yara Lewis",
+    "role": "HR",
+    "motto": "Breathe first"
+  },
+  {
+    "id": 99,
+    "name": "Violet James",
+    "role": "developer",
+    "motto": "Choose what you carry"
+  },
+  {
+    "id": 100,
+    "name": "Wade Brooks",
+    "role": "sales",
+    "motto": "Life has got all those twists and turns"
+  }
+]
